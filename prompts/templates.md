@@ -2,7 +2,7 @@
 
 ## Templates for new pieces
 
-These are generalised from the prompts above. I have not run them in this exact form.
+These are generalised from prompts used for earlier footers. I have not run them in this exact form.
 
 **A. A picture from nothing.** Best for things I give away, because nobody else's picture is inside.
 
