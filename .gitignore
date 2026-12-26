@@ -1,0 +1,11 @@
+# Large source files behind each item
+items/*/originals/
+
+# Items that cannot be published
+held/
+
+# Working material, not part of the collection
+assets/
+reference/
+inbox/
+START_PROMPT.md
